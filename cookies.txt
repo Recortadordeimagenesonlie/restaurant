@@ -1,0 +1,17 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.bahia-principe.com	TRUE	/ss/	FALSE	1999999999	SS_X_JSESSIONID	hx-Wow9Wf8NpVFRkq5RzntNxD5j4ubZXHllNxWks14Ws7Z6lc6Hy!-1080840291
+www.bahia-principe.com	TRUE	/ss	FALSE	1999999999	JSESSIONID	vV6Wow9TqIv83ikAqkp7ojL23cjQmhbosfy-w_XEbm1dXpVWVJ6u!-1684327512
+bahia-principe.com	TRUE	/	FALSE	1999999999	AKA_A2	A
+www.bahia-principe.com	TRUE	/	FALSE	1999999999	cbcf1da042e1472880328b990ba3af25	fa72a51a05ae119af29da03308d1da6b
+www.bahia-principe.com	TRUE	/	FALSE	1999999999	CBPMERCADO	WBP_ES
+www.bahia-principe.com	TRUE	/	FALSE	1999999999	CBPPAIS	ES
+.bahia-principe.com	TRUE	/	FALSE	1999999999	dtCookie	v_4_srv_3_sn_F61B9A2CAE415C1DAC40FA29ABC93DB1_perc_100000_ol_0_mul_1_app-3A27ea8b0f0ce4bbef_0_rcs-3Acss_0
+www.bahia-principe.com	TRUE	/	FALSE	1999999999	89a5de372fe6425139bd38df76e0d8da	31d8c074de346de52248cedb6b23301b
+www.bahia-principe.com	TRUE	/	FALSE	1999999999	SameSite	None
+www.bahia-principe.com	TRUE	/	FALSE	1999999999	BPLANG	3
+www.bahia-principe.com	TRUE	/	FALSE	1999999999	CBPLANG	en
+.soltour.es	TRUE	/	FALSE	1999999999	dtCookie	v_4_srv_1_sn_EB186686CC879DB2B8D39558AB068CCC_perc_100000_ol_0_mul_1_app-3Ad40cc96a6c6cb62c_1
+www.soltour.es	TRUE	/	FALSE	1999999999	08f7a71d4ead28f86a5b2f65ddaece4d	c472fed5d8102bb5296eb3c6e0b560dd
+www.soltour.es	TRUE	/	FALSE	1999999999	SameSite	None
+
